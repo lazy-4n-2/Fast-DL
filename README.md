@@ -4,7 +4,7 @@ An Android browser with a built-in download accelerator.
 
 Fast DL splits each download into several parts (1 to 16 connections) and downloads them at the same time, which can be much faster when a server limits the speed of each connection.
 
-# Personal debug pre-release shared on GitHub mainly for people I know; worked in my testing, no support or auto-updates for app code (WebView updates separately), provided AS IS with no blame/liability for issues.
+# Personal debug release shared on GitHub mainly for people I know; worked in my testing, no support or auto-updates for app code (WebView updates separately), provided AS IS with no blame/liability for issues.
 
 
 ## Features
